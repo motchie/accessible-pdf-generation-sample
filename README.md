@@ -160,4 +160,5 @@ python dump_extra.py samples/chromium.pdf    # TH の属性(Scope)、Figure の 
   - ChromiumのPDFには、作成した時刻が書き込まれるので、`pdf-dates.mjs` で、同じ長さの文字列に置き換えています（PDFの構造や、veraPDFの結果は、変わりません）。
   - WeasyPrintのPDFには、作成日時が入りません。
   - veraPDFのレポートの `buildDate` は、veraPDFのビルド日で、サンプルの日付とは関係ありません。
+- このリポジトリのアクセシビリティの対象範囲、確認した内容、確認していない内容、報告の方法は、[ACCESSIBILITY.md](ACCESSIBILITY.md) にまとめています。
 - ライセンスは [MIT License](LICENSE) です。ただし、`fonts/` に置く Noto Sans JP は SIL Open Font License 1.1 が適用されます（[`fonts/README.md`](fonts/README.md) を参照）。
