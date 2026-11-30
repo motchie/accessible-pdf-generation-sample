@@ -1,0 +1,1 @@
+PASS samples/weasyprint-pdfa2a-crisp.pdf 2a

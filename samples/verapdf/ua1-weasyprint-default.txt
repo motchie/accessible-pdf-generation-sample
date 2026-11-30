@@ -1,0 +1,1 @@
+FAIL samples/weasyprint-default.pdf ua1

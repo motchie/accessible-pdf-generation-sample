@@ -1,0 +1,1 @@
+PASS samples/takumi-pdfaonly.pdf 2a

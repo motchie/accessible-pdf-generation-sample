@@ -1,0 +1,29 @@
+{
+  "name": "accessible-pdf-generation-sample",
+  "version": "1.0.0",
+  "description": "Webシステムが出力するPDFのアクセシビリティを、Chromium・Takumi・WeasyPrintで比較するためのサンプル",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "chromium": "node chromium.mjs",
+    "chromium:default": "node chromium.mjs default",
+    "takumi": "tsx takumi.tsx ua1",
+    "takumi:ua1only": "tsx takumi.tsx ua1only",
+    "takumi:pdfaonly": "tsx takumi.tsx pdfaonly",
+    "takumi:plain": "tsx takumi.tsx plain",
+    "gaiji": "tsx gaiji.tsx",
+    "sample-html": "node make-sample-html.mjs",
+    "axe": "node axe.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "takumi-pdf": "^0.21.3"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "prettier": "^3.9.10",
+    "tsx": "^4.23.15"
+  }
+}

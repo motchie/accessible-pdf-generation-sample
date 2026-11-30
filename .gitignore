@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+# 生成物（サンプルは samples/ に保存済み）
+out/*
+!out/.gitkeep
+# フォントは fonts/README.md の手順で配置
+fonts/*.ttf

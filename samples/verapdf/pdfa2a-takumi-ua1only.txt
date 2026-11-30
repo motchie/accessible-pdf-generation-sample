@@ -1,0 +1,1 @@
+FAIL samples/takumi-ua1only.pdf 2a

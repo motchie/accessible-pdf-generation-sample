@@ -1,0 +1,1 @@
+PASS samples/takumi-ua1.pdf ua1

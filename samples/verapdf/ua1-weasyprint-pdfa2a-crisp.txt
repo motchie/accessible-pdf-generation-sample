@@ -1,0 +1,1 @@
+FAIL samples/weasyprint-pdfa2a-crisp.pdf ua1
