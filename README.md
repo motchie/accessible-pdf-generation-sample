@@ -1,6 +1,6 @@
 # accessible-pdf-generation-sample
 
-ブログ記事「Webシステムが出力するPDFをアクセシブルにする -- ChromiumによるPDF生成の問題と、その解決案」の検証に使ったコードです。
+ブログ記事「[Webシステムが出力するPDFをアクセシブルにする -- ChromiumによるPDF生成の問題と、その解決案](https://dev.classmethod.jp/articles/accessible-pdf-generation/)」の検証に使ったコードです。
 
 申込内容の控え（日本語、見出し・表・画像・リンク・ヘッダー/フッターなどを含む）を、**同じ内容・同じフォント（Noto Sans JP）** で次の3通りの方法で出力し、PDF/UA-1の機械検査（veraPDF）で比較します。
 
